@@ -1,0 +1,23 @@
+# Entorno virtual
+venv/
+.venv/
+
+# Cachés de Python
+__pycache__/
+*.py[cod]
+
+# Checkpoints de Jupyter
+.ipynb_checkpoints/
+
+# Metadatos locales de herramientas
+.atl/
+.agents/
+
+# Variables de entorno y archivos sensibles
+.env
+*.pem
+*.key
+
+# Sistema operativo
+Thumbs.db
+.DS_Store

@@ -1,0 +1,26 @@
+# Requisitos para reproducir los 20 notebooks de Trabajos Prácticos (Analisis Matemático II)
+# Entorno verificado: Python 3.13.17 (venv) sobre Windows.
+#
+# Instalacion:
+#   python -m venv venv
+#   venv\Scripts\activate
+#   pip install -r requirements.txt
+#
+# Ejecucion de los notebooks:
+#   jupyter notebook  (o jupyter lab, VS Code, etc.)
+#   En cada notebook: Cell -> Run All. Cada .ipynb es independiente y autocontenido.
+#
+# Visualizaciones Manim (opcional, no verificadas en este entorno por falta de ffmpeg):
+#   pip install manim
+#   Instalar ffmpeg (ffmpeg.org) y agregarlo al PATH.
+#   Ejecutar escena: manim -pql <archivo.py> <NombreDeEscena>
+
+numpy>=2.1
+scipy>=1.13
+sympy>=1.11
+matplotlib>=3.5
+jupyter-client>=8.0
+ipykernel>=7.0
+nbformat>=5.0
+nbclient>=0.10
+manim>=0.22
